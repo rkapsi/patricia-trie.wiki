@@ -1,3 +1,5 @@
+_By rkapsi from Google Code (restored) ‒ Updated Feb 4, 2010_
+
 This is a simple example how to use the PATRICIA Trie. The basic concept is very similar to a [SortedMap] which uses a [Comparator] to compare keys. The PATRICIA Trie is a bit trickier though. It needs bitwise access to the keys. That means one must think in terms of bits and not bytes, characters or an object being greater than an another. The PATRICIA Trie's version of a Comparator is called a KeyAnalyzer and it comes with a couple implementations like the StringKeyAnalyzer.
 
 ```java
